@@ -1,5 +1,11 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
+  <ItemGroup>
+    <ProjectReference Include="..\Friver.Core\Friver.Core.csproj" />
+    <ProjectReference Include="..\Friver.Common\Friver.Common.csproj" />
+    <ProjectReference Include="..\Friver.Network\Friver.Network.csproj" />
+  </ItemGroup>
+
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>

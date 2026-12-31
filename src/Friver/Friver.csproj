@@ -1,5 +1,15 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
+  <ItemGroup>
+    <ProjectReference Include="..\Friver.Core\Friver.Core.csproj" />
+    <ProjectReference Include="..\Friver.Games\Friver.Games.csproj" />
+    <ProjectReference Include="..\Friver.Downloads\Friver.Downloads.csproj" />
+    <ProjectReference Include="..\Friver.Store\Friver.Store.csproj" />
+    <ProjectReference Include="..\Friver.Accounts\Friver.Accounts.csproj" />
+    <ProjectReference Include="..\Friver.Database\Friver.Database.csproj" />
+    <ProjectReference Include="..\Friver.Updates\Friver.Updates.csproj" />
+  </ItemGroup>
+
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net11.0-windows</TargetFramework>

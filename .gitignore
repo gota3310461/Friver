@@ -1,14 +1,14 @@
 # build output
-bin\
-obj\
+bin/
+obj/
 
 # visual studio
-.vs\
+.vs/
 *.user
 *.suo
 
 # rider
-.idea\
+.idea/
 
 # temp files 
 *.tmp
