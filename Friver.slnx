@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Friver.Accounts/Friver.Accounts.csproj" />
+    <Project Path="src/Friver.Common/Friver.Common.csproj" />
+    <Project Path="src/Friver.Core/Friver.Core.csproj" />
+    <Project Path="src/Friver.Database/Friver.Database.csproj" />
+    <Project Path="src/Friver.Downloads/Friver.Downloads.csproj" />
+    <Project Path="src/Friver.Games/Friver.Games.csproj" />
+    <Project Path="src/Friver.Network/Friver.Network.csproj" />
+    <Project Path="src/Friver.Store/Friver.Store.csproj" />
+    <Project Path="src/Friver.Updates/Friver.Updates.csproj" />
+    <Project Path="src/Friver/Friver.csproj" />
+  </Folder>
+</Solution>

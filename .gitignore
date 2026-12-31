@@ -1,0 +1,19 @@
+# build output
+bin\
+obj\
+
+# visual studio
+.vs\
+*.user
+*.suo
+
+# rider
+.idea\
+
+# temp files 
+*.tmp
+*.log
+
+# os files
+Thumbs.db 
+Desktop.ini
